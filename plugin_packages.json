@@ -1103,5 +1103,18 @@
     },
     "public_key": "MCowBQYDK2VwAyEAooO28SYpwNV2rcEG8zH/HLmz1sRqvQ2AbVhVD8KpKIc=",
     "repository": "burkocyigit/wsdler-caido"
+  },
+  {
+    "id": "insomnia-mcp",
+    "name": "Insomnia (MCP)",
+    "license": "MIT",
+    "description": "Send captured requests to the Insomnia / Dominator MCP offensive toolkit (port scan, subdomain/DNS enum, quick/full scan, 1day, SQLi, webexploit and more) and run any live MCP tool from a dedicated page.",
+    "author": {
+      "name": "CQR Cybersecurity LLC",
+      "email": "red@cqr.company",
+      "url": "https://insom.ai"
+    },
+    "public_key": "MCowBQYDK2VwAyEABG6LmMMM6XV3a6DBRVReY5L/4JUR6pU8mHioadWnecY=",
+    "repository": "CQR-Cybersecurity-LLC/insomnia-proxy-plugins"
   }
 ]
