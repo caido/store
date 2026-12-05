@@ -1105,6 +1105,19 @@
     "repository": "burkocyigit/wsdler-caido"
   },
   {
+    "id": "quick-highlight",
+    "name": "Quick Highlight",
+    "license": "MIT",
+    "description": "Customizable keyboard shortcuts to toggle request highlight colors for caido.",
+    "author": {
+      "name": "sam",
+      "email": "sam@blueteamjobs.com",
+      "url": "https://blueteamjobs.com"
+    },
+    "public_key": "MCowBQYDK2VwAyEAFHd64kkZw14sOgFmFum3gmk4S8wdNzCb8wfWGcBlSdg=",
+    "repository": "commandoption1/quick-highlight"
+  },
+  {
     "id": "hirdman-radar",
     "name": "Hirdman Radar",
     "license": "PolyForm-Shield-1.0.0",
