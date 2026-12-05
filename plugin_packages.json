@@ -1116,5 +1116,18 @@
     },
     "public_key": "MCowBQYDK2VwAyEAFHd64kkZw14sOgFmFum3gmk4S8wdNzCb8wfWGcBlSdg=",
     "repository": "commandoption1/quick-highlight"
+  },
+  {
+    "id": "hirdman-radar",
+    "name": "Hirdman Radar",
+    "license": "PolyForm-Shield-1.0.0",
+    "description": "Find the subdomains of a target and see which hosts appear in leaked credentials and infostealer logs. Counts only, nothing is sent to the target, and a Private project switch sends nothing at all. Caido version of the Hirdman Radar extension for Burp Suite.",
+    "author": {
+      "name": "HIRDMAN",
+      "email": "info@hirdman.pro",
+      "url": "https://hirdman.pro"
+    },
+    "public_key": "MCowBQYDK2VwAyEAvnce1WkN5vm2BGm+LdciMhC+56pOuO/tjuDsIfAnftA=",
+    "repository": "grimnir/hirdman-radar-caido"
   }
 ]
