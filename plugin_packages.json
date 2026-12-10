@@ -1149,11 +1149,11 @@
     "license": "MIT",
     "description": "Show what you are doing in Caido on your Discord profile: the current page, time on it, and total time. Project and Replay tab names are off by default for programs under NDA.",
     "author": {
-      "name": "UnitaryTag",
-      "email": "53134821+UnitaryTag@users.noreply.github.com",
-      "url": "https://github.com/UnitaryTag"
+      "name": "yearsofabuse",
+      "email": "53134821+yearsofabuse@users.noreply.github.com",
+      "url": "https://github.com/yearsofabuse"
     },
     "public_key": "MCowBQYDK2VwAyEAbEzxd9mZrvOqFnAudxE6hdsX6tQ3UZNCfQaEHXGc9YY=",
-    "repository": "UnitaryTag/Caido-Rich-Presence"
+    "repository": "yearsofabuse/Caido-Rich-Presence"
   }
 ]
