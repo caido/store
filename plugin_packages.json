@@ -1131,6 +1131,19 @@
     "repository": "grimnir/hirdman-radar-caido"
   },
   {
+    "id": "git-explorer",
+    "name": "Git Explorer",
+    "license": "MIT",
+    "description": "Interactively browse exposed .git/ directories over HTTP(S) by lazily fetching, decompressing and decoding Git objects on demand. For authorized security assessments only.",
+    "author": {
+      "name": "Sergey Belov (Kaimi)",
+      "email": "sergey@belov.expert",
+      "url": "https://github.com/kaimi-/caido-git-explorer"
+    },
+    "public_key": "MCowBQYDK2VwAyEAuRd3j9Vq9JcyaqhL5FvJLu0BDh+YYqYSvx5SH15CZfA=",
+    "repository": "kaimi-/caido-git-explorer"
+  },
+  {
     "id": "discord-rich-presence",
     "name": "Discord Rich Presence",
     "license": "MIT",
