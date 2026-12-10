@@ -1142,5 +1142,18 @@
     },
     "public_key": "MCowBQYDK2VwAyEAuRd3j9Vq9JcyaqhL5FvJLu0BDh+YYqYSvx5SH15CZfA=",
     "repository": "kaimi-/caido-git-explorer"
+  },
+  {
+    "id": "discord-rich-presence",
+    "name": "Discord Rich Presence",
+    "license": "MIT",
+    "description": "Show what you are doing in Caido on your Discord profile: the current page, time on it, and total time. Project and Replay tab names are off by default for programs under NDA.",
+    "author": {
+      "name": "yearsofabuse",
+      "email": "53134821+yearsofabuse@users.noreply.github.com",
+      "url": "https://github.com/yearsofabuse"
+    },
+    "public_key": "MCowBQYDK2VwAyEAbEzxd9mZrvOqFnAudxE6hdsX6tQ3UZNCfQaEHXGc9YY=",
+    "repository": "yearsofabuse/Caido-Rich-Presence"
   }
 ]
