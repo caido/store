@@ -1142,5 +1142,18 @@
     },
     "public_key": "MCowBQYDK2VwAyEAuRd3j9Vq9JcyaqhL5FvJLu0BDh+YYqYSvx5SH15CZfA=",
     "repository": "kaimi-/caido-git-explorer"
+  },
+  {
+    "id": "tagvertor",
+    "name": "Tagvertor",
+    "license": "MIT",
+    "description": "Hackvertor-style tags: wrap text in <@base64>...</@base64> and it is converted when the request is sent.",
+    "author": {
+      "name": "novakele",
+      "email": "novakele@pm.me",
+      "url": "https://github.com/novakele"
+    },
+    "public_key": "MCowBQYDK2VwAyEADNlrhyu2ln2ceMZy9eX9aMixNH1r+wWeHwXUZaYfw3o=",
+    "repository": "novakele/tagvertor"
   }
 ]
