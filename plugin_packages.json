@@ -1168,5 +1168,18 @@
     },
     "public_key": "MCowBQYDK2VwAyEAU4iKQ6fuEDBqiKCr5b9Rqoca8+AGj6GIfAxKB20Ht0M=",
     "repository": "novakele/BetterScreenshot"
+  },
+  {
+    "id": "simulate-manual-testing",
+    "name": "Simulate Manual Testing",
+    "license": "MIT",
+    "description": "Sends changed copies of your in-scope HTTP History requests at irregular intervals, so the traffic looks like someone testing by hand. Does not analyse responses.",
+    "author": {
+      "name": "novakele",
+      "email": "novakele@pm.me",
+      "url": "https://github.com/novakele/simulate-manual-testing"
+    },
+    "public_key": "MCowBQYDK2VwAyEApKAfUx2SNZmnootrnU+WmlLm4t584Z2cs+92m46LSAc=",
+    "repository": "novakele/simulate-manual-testing"
   }
 ]
