@@ -1155,5 +1155,18 @@
     },
     "public_key": "MCowBQYDK2VwAyEADNlrhyu2ln2ceMZy9eX9aMixNH1r+wWeHwXUZaYfw3o=",
     "repository": "novakele/tagvertor"
+  },
+  {
+    "id": "betterscreenshot",
+    "name": "BetterScreenshot",
+    "license": "MIT",
+    "description": "Report-ready images of a request and its response: right-click any request, trim the noise, wrap at 120 columns, copy or save.",
+    "author": {
+      "name": "novakele",
+      "email": "novakele@pm.me",
+      "url": "https://github.com/novakele"
+    },
+    "public_key": "MCowBQYDK2VwAyEAU4iKQ6fuEDBqiKCr5b9Rqoca8+AGj6GIfAxKB20Ht0M=",
+    "repository": "novakele/BetterScreenshot"
   }
 ]
