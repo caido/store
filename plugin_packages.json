@@ -1168,5 +1168,18 @@
     },
     "public_key": "MCowBQYDK2VwAyEAU4iKQ6fuEDBqiKCr5b9Rqoca8+AGj6GIfAxKB20Ht0M=",
     "repository": "novakele/BetterScreenshot"
+  },
+  {
+    "id": "shovel",
+    "name": "Shovel",
+    "license": "MIT",
+    "description": "Recursive content discovery with smart soft-404 detection, custom wordlists and history-aware skipping",
+    "author": {
+      "name": "MNM",
+      "email": "tc-mnm@hotmail.com",
+      "url": "https://github.com/1xPwn"
+    },
+    "public_key": "MCowBQYDK2VwAyEAdMJIsL6EQeUx3jVMTOfPWyphRXE25j0AvdvMZB3UeB8=",
+    "repository": "1xPwn/shovel"
   }
 ]
