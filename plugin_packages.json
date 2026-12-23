@@ -1158,7 +1158,7 @@
   },
   {
     "id": "betterscreenshot",
-    "name": "BetterScreenshot",
+    "name": "Exhibit",
     "license": "MIT",
     "description": "Report-ready images of a request and its response: right-click any request, trim the noise, wrap at 120 columns, copy or save.",
     "author": {
