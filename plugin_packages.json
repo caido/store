@@ -1181,5 +1181,18 @@
     },
     "public_key": "MCowBQYDK2VwAyEAdMJIsL6EQeUx3jVMTOfPWyphRXE25j0AvdvMZB3UeB8=",
     "repository": "1xPwn/shovel"
+  },
+  {
+    "id": "takeover-radar",
+    "name": "Takeover Radar",
+    "license": "MIT",
+    "description": "Find dangling DNS records and subdomain takeover candidates with DNS resolution and HTTP fingerprinting",
+    "author": {
+      "name": "MNM",
+      "email": "tc-mnm@hotmail.com",
+      "url": "https://github.com/1xPwn"
+    },
+    "public_key": "MCowBQYDK2VwAyEAN68FANDcZ+0TF2nOrvER7Kd/DMHvQoPCIziOuiobLl4=",
+    "repository": "1xPwn/takeover-radar"
   }
 ]
