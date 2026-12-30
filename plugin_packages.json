@@ -1181,5 +1181,18 @@
     },
     "public_key": "MCowBQYDK2VwAyEAdMJIsL6EQeUx3jVMTOfPWyphRXE25j0AvdvMZB3UeB8=",
     "repository": "1xPwn/shovel"
+  },
+  {
+    "id": "tokenswap",
+    "name": "TokenSwap",
+    "license": "MIT",
+    "description": "Obtain and replace authentication tokens: run a login sequence, capture a token, and inject it into matching requests. A Caido port of ATOR.",
+    "author": {
+      "name": "novakele",
+      "email": "novakele@pm.me",
+      "url": "https://github.com/novakele/TokenSwap"
+    },
+    "public_key": "MCowBQYDK2VwAyEAzDRRctFAQBGePbVJxZt199MbZgX51PllVKR70d8qeW0=",
+    "repository": "novakele/TokenSwap"
   }
 ]
