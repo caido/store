@@ -1194,5 +1194,18 @@
     },
     "public_key": "MCowBQYDK2VwAyEAzDRRctFAQBGePbVJxZt199MbZgX51PllVKR70d8qeW0=",
     "repository": "novakele/TokenSwap"
+  },
+  {
+    "id": "automatio",
+    "name": "Automatio",
+    "license": "MIT",
+    "description": "Ask an AI agent about a request or response: it searches the web, reads pages and links its sources",
+    "author": {
+      "name": "Automatio",
+      "email": "support@automatio.ai",
+      "url": "https://automatio.ai"
+    },
+    "public_key": "MCowBQYDK2VwAyEAtlzYWCxd08SsTrXk0Kl212/ZNrSVTngjWBCj7sY4dJU=",
+    "repository": "automatio-co/automatio-caido"
   }
 ]
